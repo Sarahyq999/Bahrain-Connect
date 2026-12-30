@@ -1,0 +1,23 @@
+<nav>
+    <a href="/" class="brand">Bahrain Connect</a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="#opportunities">Opportunities</a>
+        <a href="#community">Community</a>
+        <a href="#about">About</a>
+    </div>
+
+    <div class="actions">
+        <% if (user) { %>
+            <a href="/dashboard">Dashboard</a>
+
+            <form action="/auth/signout?_method=DELETE" method="POST">
+                <button type="submit">Sign Out</button>
+            </form>
+        <% } else { %>
+            <a href="/auth/signin">Sign In</a>
+            <a href="/auth/signup/" class="button">Sign Up</a>
+        <% } %>
+    </div>
+</nav>

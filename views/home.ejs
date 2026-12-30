@@ -1,17 +1,23 @@
 <%- include('./partials/head') %>
 <body>
+    <%- include('./partials/nav') %>
 
-    <% if (user) { %>
-        <h1>Welcome to the app, <%= user.username %></h1>
-        <form action="/auth/signout?_method=DELETE" method="POST">
-            <button type="submit">Sign Out</button>
-        </form>
-        <p><a href="/dashboard">View Dashboard</a></p>
-    <% } else { %>
-        <h1>Welcome to the app!</h1>
-        <a href="/auth/signup/">Sign Up</a>
-        <a href="/auth/signin">Sign In</a>
-    <% } %>
+    <main>
+        <div class="hero">
+            <p>BAHRAIN CONNECT</p>
+<h1>The Future<br>Starts Here.</h1>
 
+<p>Connecting people, opportunities and
+    communities across Bahrain</p>
+         
+
+            <% if (user) { %>
+                <h2>Welcome, <%= user.username %>!</h2>
+                <a href="/dashboard" class="button">View Dashboard</a>
+            <% } else { %>
+                <a href="/auth/signup/" class="button">Get Started</a>
+            <% } %>
+        </div>
+    </main>
 </body>
 </html>

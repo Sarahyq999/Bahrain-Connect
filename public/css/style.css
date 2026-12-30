@@ -1,0 +1,91 @@
+html {
+    --primary: #a50021;
+    --secondary: #800019;
+    --background: #101521;
+    --surface: #ffffff;
+    --text: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+main {
+    width: 100%;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem 5%;
+    background: var(--background);
+}
+
+nav a {
+    color: var(--surface);
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links, .actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.hero {
+    padding: 5rem 8%;
+    min-height: 90vh;
+    background-image: url('/images/bahrain.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    max-width: 500px;
+}
+
+button, .button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    color: var(--surface);
+    background: var(--primary);
+    border: none;
+    border-radius: 0.5rem;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .button:hover {
+    background: var(--secondary);
+}
